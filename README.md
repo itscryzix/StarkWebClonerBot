@@ -147,5 +147,5 @@ Custom license — see [LICENSE](./LICENSE).
 **Stark Coder ! (@notrivu.exe)**  
 Stark Development
 
-- GitHub: https://github.com/itsStark
+- GitHub: https://github.com/itscryzix
 - Community: https://discord.gg/jZTKtpVsZU
